@@ -74,6 +74,10 @@ export type Extras = {
   sandwich?: boolean; // held in the front hand
   flush?: number; // 0..1 red face from effort (straining at a jar lid)
   ghost?: boolean; // see-through white ghost with a halo (cartoon "death" gag, never graphic)
+  dress?: boolean; // ep14: a bridal gown snagged from a shop display (skirt over the shorts)
+  veil?: 0 | 1 | 2; // ep14: 1 = bridal veil down over the face (blind), 2 = flipped back
+  drip?: boolean; // ep14: soaked from a fountain: hair flat, drips falling
+  mop?: boolean; // a mop held in both hands (janitors)
 };
 
 export type CharState = {

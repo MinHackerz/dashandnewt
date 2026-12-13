@@ -9,6 +9,8 @@ import { OneFlare } from "./episodes/ep10-one-flare/OneFlare";
 import { DURATION as FLARE_DURATION } from "./episodes/ep10-one-flare/timeline";
 import { WrongDoor } from "./episodes/ep11-wrong-door/WrongDoor";
 import { RightThere } from "./episodes/ep12-right-there/RightThere";
+import { WetFloor } from "./episodes/ep14-wet-floor/WetFloor";
+import { DURATION as WET_DURATION } from "./episodes/ep14-wet-floor/timeline";
 import { StaticZap } from "./episodes/ep13-static-zap/StaticZap";
 import { FrozenTurkey, FrozenTurkeyThumb, S01_DURATION } from "./episodes/s01-frozen-turkey/FrozenTurkey";
 import { Shiver, S02_DURATION } from "./episodes/s02-shiver/Shiver";
@@ -17,6 +19,7 @@ import { DURATION as ZAP_DURATION } from "./episodes/ep13-static-zap/timeline";
 import { DURATION as POOL_DURATION } from "./episodes/ep12-right-there/timeline";
 import { DURATION as DOOR_DURATION } from "./episodes/ep11-wrong-door/timeline";
 import { CastSheet } from "./rig2d/CastSheet";
+import { FlatSheet } from "./rig2d/FlatSheet";
 import { CastSheet3D, LookBeach, LookPark, LookStreet } from "./world3d/LookSheet";
 import { ChannelAvatar, ChannelBanner, ChannelBannerSafeArea } from "./channel/ChannelArt";
 import { TheButton } from "./episodes/ep01-the-button/TheButton";
@@ -129,6 +132,14 @@ export const RemotionRoot: React.FC = () => {
         height={1920}
       />
       <Composition
+        id="WetFloor"
+        component={WetFloor}
+        durationInFrames={Math.round(WET_DURATION * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
         id="StaticZap"
         component={StaticZap}
         durationInFrames={Math.round(ZAP_DURATION * 30)}
@@ -161,6 +172,9 @@ export const RemotionRoot: React.FC = () => {
         width={1080}
         height={1920}
       />
+      <Folder name="LookFlat">
+        <Still id="FlatSheet" component={FlatSheet} width={1080} height={1920} />
+      </Folder>
       <Folder name="Look3D">
         <Still id="CastSheet3D" component={CastSheet3D} width={1080} height={1920} />
         <Still id="LookBeach" component={LookBeach} width={1080} height={1920} />
