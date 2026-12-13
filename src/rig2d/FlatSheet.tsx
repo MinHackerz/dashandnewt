@@ -44,7 +44,7 @@ export const FlatSheet: React.FC = () => (
         { who: "dash", c: fs(860, "alarmed", "horror", { facing: -1 }, ["open", "open"]) },
       ]} />
       <Row y={1180} items={[
-        { who: "dash", c: fs(200, "reachFwd", "uhoh", {}, ["open", "open"], { dress: true, veil: 1 }) },
+        { who: "dash", c: fs(200, "cheer", "unimpressed", {}, ["fist", "fist"]) },
         { who: "dash", c: fs(540, "stand", "soggy", {}, ["fist", "fist"], { drip: true }) },
         { who: "janitor", c: fs(860, "stand", "unimpressed", { facing: -1 }, ["fist", "fist"], { mop: true }) },
       ]} />
