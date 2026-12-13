@@ -32,3 +32,6 @@ public/renders/
 __pycache__/
 *.pyc
 tools/render/thermal_state
+
+# Google Fonts vendored for sandboxed renders (tools/render/fonts-local.sh)
+public/gfonts/
